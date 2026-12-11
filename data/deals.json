@@ -1,5 +1,12 @@
 [
   {
+    "seen_at": "2026-12-11 11:44",
+    "route": "WAW-???",
+    "price": 10.0,
+    "source": "rss:fly4free.pl",
+    "url": "https://www.fly4free.pl/tatry-pociagiem-w-supercenie-10pln/"
+  },
+  {
     "seen_at": "2026-12-03 19:27",
     "route": "KRK-???",
     "price": 5.0,
